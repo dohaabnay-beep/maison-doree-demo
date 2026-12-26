@@ -1,0 +1,285 @@
+/* GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #f8f5ef;
+    color: #25231f;
+}
+
+/* COLORS */
+:root {
+    --gold: #b9975b;
+    --dark: #211e19;
+    --cream: #f8f5ef;
+}
+
+/* HEADER */
+header {
+    background-color: var(--dark);
+    padding: 20px 7%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h1 {
+    color: white;
+    font-size: 27px;
+}
+
+nav h1 span,
+footer span {
+    color: var(--gold);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--gold);
+}
+
+.nav-btn {
+    text-decoration: none;
+    color: var(--gold);
+    border: 1px solid var(--gold);
+    padding: 10px 20px;
+}
+
+/* HERO */
+.hero {
+    min-height: 600px;
+    background-image: linear-gradient(
+        rgba(0,0,0,0.55),
+        rgba(0,0,0,0.55)
+    ), url("images/restaurant.jfif");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+    padding: 60px 10%;
+}
+
+.hero-content {
+    max-width: 600px;
+    color: white;
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.hero h2 {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero h2 span {
+    color: var(--gold);
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background-color: var(--gold);
+    color: var(--dark);
+    text-decoration: none;
+    padding: 15px 25px;
+    transition: 0.3s;
+    border-radius: 20px;
+}
+
+.main-btn:hover {
+    background-color: gray;
+    transform: scale(1.2);
+}
+
+/* ABOUT */
+.about {
+    padding: 100px 10%;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image,
+.about-text {
+    width: 50%;
+}
+
+.about-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+}
+
+.about-text h2,
+.menu h2,
+.contact h2 {
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.about-text > p:not(.subtitle) {
+    line-height: 1.9;
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.text-link {
+    color: var(--gold);
+    text-decoration: none;
+}
+
+/* MENU */
+.menu {
+    padding: 80px 8%;
+    text-align: center;
+    background-color: #eee8dc;
+}
+
+.menu-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.menu-card {
+    background-color: white;
+    width: 33%;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-10px);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    margin: 20px 0 10px;
+}
+
+.menu-card p {
+    color: #777;
+    padding: 0 15px;
+    line-height: 1.6;
+}
+
+.menu-card span {
+    display: block;
+    color: var(--gold);
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* CONTACT */
+.contact {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.contact > p:not(.subtitle) {
+    color: #777;
+    margin-bottom: 30px;
+    line-height: 1.7;
+}
+
+/* FOOTER */
+footer {
+    background-color: var(--dark);
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+footer p {
+    margin-top: 15px;
+    color: #aaa;
+}
+
+/* RESPONSIVE */
+@media screen and (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 50px 7%;
+    }
+
+    .hero h2 {
+        font-size: 43px;
+    }
+
+    .about {
+        flex-direction: column;
+        padding: 60px 7%;
+    }
+
+    .about-image,
+    .about-text {
+        width: 100%;
+    }
+
+    .menu-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .menu-card {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .about-text h2,
+    .menu h2,
+    .contact h2 {
+        font-size: 32px;
+    }
+
+}
